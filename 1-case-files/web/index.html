@@ -3,19 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Treasure Grid</title>
+  <title>Case Files</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h1>Treasure <span>Grid</span></h1>
-    <p>A 2D array expedition</p>
-    <div class="bar"><div id="progress"></div></div>
+    <h1>Case Files</h1>
     <p id="count"></p>
   </header>
-  <nav id="levels" aria-label="Levels"></nav>
+  <nav id="jobs" aria-label="Cases"></nav>
   <main>
     <section class="card">
+      <p id="message" role="status"></p>
+      <div id="grid"></div>
+      <p id="caption"></p>
+      <div id="cases"></div>
+      <pre id="console" hidden></pre>
+    </section>
+    <section class="card brief">
       <p id="skill" class="tag"></p>
       <h2 id="title"></h2>
       <p id="story"></p>
@@ -23,20 +28,12 @@
       <details id="notes">
         <summary>Show hint</summary>
         <p id="note"></p>
-        <pre id="example"></pre>
       </details>
       <div class="actions">
-        <button id="prev">&larr; Back</button>
-        <button id="run">Run tests</button>
-        <button id="next">Next &rarr;</button>
+        <button id="prev">Previous</button>
+        <button id="run">Investigate</button>
+        <button id="next">Next</button>
       </div>
-    </section>
-    <section class="card sea">
-      <p id="message" role="status"></p>
-      <div id="grid"></div>
-      <p id="caption"></p>
-      <div id="cases"></div>
-      <pre id="console" hidden></pre>
     </section>
   </main>
   <script src="app.js"></script>

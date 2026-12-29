@@ -3,11 +3,11 @@
   "configurations": [
     {
       "type": "java",
-      "name": "treasure-grid",
+      "name": "case-files",
       "request": "launch",
       "mainClass": "Runner",
-      "projectName": "treasure-grid",
-      "cwd": "${workspaceFolder}/1-treasure-grid",
+      "projectName": "case-files",
+      "cwd": "${workspaceFolder}/1-case-files",
       "console": "internalConsole",
       "serverReadyAction": {
         "pattern": "running at (http://localhost:[0-9]+)",
