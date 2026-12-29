@@ -1,0 +1,47 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "treasure-grid",
+      "request": "launch",
+      "mainClass": "Runner",
+      "projectName": "treasure-grid",
+      "cwd": "${workspaceFolder}/1-treasure-grid",
+      "console": "internalConsole",
+      "serverReadyAction": {
+        "pattern": "running at (http://localhost:[0-9]+)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    },
+    {
+      "type": "java",
+      "name": "station-scan",
+      "request": "launch",
+      "mainClass": "Runner",
+      "projectName": "station-scan",
+      "cwd": "${workspaceFolder}/2-station-scan",
+      "console": "internalConsole",
+      "serverReadyAction": {
+        "pattern": "running at (http://localhost:[0-9]+)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    },
+    {
+      "type": "java",
+      "name": "harvest-grid",
+      "request": "launch",
+      "mainClass": "Runner",
+      "projectName": "harvest-grid",
+      "cwd": "${workspaceFolder}/3-harvest-grid",
+      "console": "internalConsole",
+      "serverReadyAction": {
+        "pattern": "running at (http://localhost:[0-9]+)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Station Scan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside>
+    <h1>STATION<br>SCAN</h1>
+    <p id="count"></p>
+    <nav id="missions" aria-label="Missions"></nav>
+  </aside>
+  <main>
+    <section class="panel">
+      <p id="skill" class="tag"></p>
+      <h2 id="title"></h2>
+      <p id="story"></p>
+      <pre id="signature"></pre>
+      <details id="notes">
+        <summary>Show hint</summary>
+        <p id="note"></p>
+        <pre id="example"></pre>
+      </details>
+      <div class="actions">
+        <button id="prev">Previous</button>
+        <button id="run">Run diagnostics</button>
+        <button id="next">Next</button>
+      </div>
+    </section>
+    <section class="panel">
+      <p id="message" role="status"></p>
+      <div id="cases"></div>
+      <div id="grid"></div>
+      <p id="caption"></p>
+      <pre id="console" hidden></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

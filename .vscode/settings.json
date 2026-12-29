@@ -1,0 +1,15 @@
+{
+  "java.server.launchMode": "Standard",
+  "workbench.startupEditor": "none",
+  "files.exclude": {
+    ".vscode": true,
+    ".devcontainer": true,
+    "**/bin": true,
+    "**/out": true,
+    "**/.project": true,
+    "**/.classpath": true,
+    ".gitignore": true
+  },
+  "redhat.telemetry.enabled": false,
+  "editor.minimap.enabled": false
+}

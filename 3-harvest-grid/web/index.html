@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harvest Grid</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Harvest Grid</h1>
+    <p id="count"></p>
+  </header>
+  <nav id="jobs" aria-label="Jobs"></nav>
+  <main>
+    <section class="card">
+      <p id="message" role="status"></p>
+      <div id="grid"></div>
+      <p id="caption"></p>
+      <div id="cases"></div>
+      <pre id="console" hidden></pre>
+    </section>
+    <section class="card brief">
+      <p id="skill" class="tag"></p>
+      <h2 id="title"></h2>
+      <p id="story"></p>
+      <pre id="signature"></pre>
+      <details id="notes">
+        <summary>Show hint</summary>
+        <p id="note"></p>
+      </details>
+      <div class="actions">
+        <button id="prev">Previous</button>
+        <button id="run">Check my work</button>
+        <button id="next">Next</button>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "AP CS A: 2D Arrays Unit",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "customizations": {
+    "vscode": {
+      "extensions": ["vscjava.vscode-java-pack"]
+    }
+  },
+  "postCreateCommand": "git remote set-branches --add origin answers && git fetch origin answers && { git show-ref -q --verify refs/heads/answers || git branch --track answers origin/answers; } || true",
+  "portsAttributes": {
+    "8080": { "label": "Lesson", "onAutoForward": "silent" }
+  }
+}
