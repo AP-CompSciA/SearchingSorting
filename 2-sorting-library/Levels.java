@@ -10,7 +10,9 @@ public class Levels {
 
     /** Task 1: trade the values at indexes i and j. */
     public static void swap(int[] shelf, int i, int j) {
-        // TODO
+        int temp = shelf[i];
+        shelf[i] = shelf[j];
+        shelf[j] = temp;
     }
 
     /**
@@ -18,8 +20,15 @@ public class Levels {
      * If the smallest value appears more than once there, return its first index.
      */
     public static int indexOfSmallest(int[] shelf, int start) {
-        // TODO
-        return -1;
+        int smallest = shelf[start];
+        int smallestIndex = start;
+        for(int i=start; i<shelf.length; i++) {
+            if(shelf[i] < smallest) {
+                smallest = shelf[i];
+                smallestIndex = i;
+            }
+        }
+        return smallestIndex;
     }
 
     /**
@@ -27,12 +36,15 @@ public class Levels {
      * smallest value from index i to the end (the first one, if there is a tie).
      */
     public static void selectionStep(int[] shelf, int i) {
-        // TODO
+        int smallestIndex = indexOfSmallest(shelf, i);
+        swap(shelf, i, smallestIndex);
     }
 
     /** Task 4: sort the whole shelf using selection sort. */
     public static void selectionSort(int[] shelf) {
-        // TODO
+        for(int i=0; i<shelf.length; i++) {
+            selectionStep(shelf, i);
+        }
     }
 
     /**
@@ -41,12 +53,17 @@ public class Levels {
      * Do not change anything after index i.
      */
     public static void insertStep(int[] shelf, int i) {
-        // TODO
+        while(i > 0 && shelf[i] < shelf[i-1]) {
+            int temp = shelf[i-1];
+            shelf[i-1] = shelf[i];
+            shelf[i] = temp;
+            i--;
+        }
     }
 
     /** Task 6: sort the whole shelf using insertion sort. */
     public static void insertionSort(int[] shelf) {
-        // TODO
+        for(int i=0; i<shelf.length; i++) insertStep(shelf, i);
     }
 
     /**
@@ -54,8 +71,18 @@ public class Levels {
      * A shift is one value moving one place to the right.
      */
     public static int countShifts(int[] shelf) {
-        // TODO
-        return -1;
+        int totalShifts = 0;
+        for(int i=0; i<shelf.length; i++) {
+            int index = i;
+            while(index > 0 && shelf[index] < shelf[index-1]) {
+                totalShifts++;
+                int temp = shelf[index-1];
+                shelf[index-1] = shelf[index];
+                shelf[index] = temp;
+                index--;
+            }
+        }
+        return totalShifts;
     }
 
     /**
@@ -63,6 +90,14 @@ public class Levels {
      * Books with the same number of pages stay in their original order.
      */
     public static void sortByPages(ArrayList<Book> books) {
-        // TODO
+        for(int i=0; i<books.size(); i++) {
+            int index = i;
+            while(index > 0 && books.get(index).getPages() < books.get(index-1).getPages()) {
+                Book temp = books.get(index-1);
+                books.set(index-1, books.get(index));
+                books.set(index, temp);
+                index--;
+            }
+        }
     }
 }
