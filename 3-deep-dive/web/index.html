@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deep Dive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside>
+    <h1>Deep Dive</h1>
+    <p id="count"></p>
+    <nav id="dives" aria-label="Dives"></nav>
+  </aside>
+  <main>
+    <p id="skill"></p>
+    <h2 id="title"></h2>
+    <p id="story"></p>
+    <pre id="signature"></pre>
+    <details id="notes">
+      <summary>Show hint</summary>
+      <p id="note"></p>
+    </details>
+    <div class="actions">
+      <button id="run">Dive</button>
+      <button id="prev">Shallower</button>
+      <button id="next">Deeper</button>
+    </div>
+    <p id="message" role="status"></p>
+    <ol id="log"></ol>
+    <pre id="console" hidden></pre>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

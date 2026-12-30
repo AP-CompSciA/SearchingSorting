@@ -38,11 +38,11 @@
     },
     {
       "type": "java",
-      "name": "harvest-grid",
+      "name": "deep-dive",
       "request": "launch",
       "mainClass": "Runner",
-      "projectName": "harvest-grid",
-      "cwd": "${workspaceFolder}/3-harvest-grid",
+      "projectName": "deep-dive",
+      "cwd": "${workspaceFolder}/3-deep-dive",
       "console": "internalConsole",
       "serverReadyAction": {
         "pattern": "running at (http://localhost:[0-9]+)",
