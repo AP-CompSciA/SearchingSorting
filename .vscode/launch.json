@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Runner",
+      "request": "launch",
+      "mainClass": "Runner",
+      "projectName": ""
+    },
+    {
+      "type": "java",
       "name": "case-files",
       "request": "launch",
       "mainClass": "Runner",
@@ -17,11 +24,11 @@
     },
     {
       "type": "java",
-      "name": "station-scan",
+      "name": "sorting-library",
       "request": "launch",
       "mainClass": "Runner",
-      "projectName": "station-scan",
-      "cwd": "${workspaceFolder}/2-station-scan",
+      "projectName": "sorting-library",
+      "cwd": "${workspaceFolder}/2-sorting-library",
       "console": "internalConsole",
       "serverReadyAction": {
         "pattern": "running at (http://localhost:[0-9]+)",

@@ -14,7 +14,7 @@ You can also start a lesson from a Git Bash, Mac, Linux or Codespaces terminal:
 
     bash run.sh treasure-grid
 
-Lessons: `case-files`, `b`, `c`.
+Lessons: `case-files`, `sorting-library`, `c`.
  
 Edit the `Levels.java` in the same folder as the lesson you are running. Stop one lesson (**Ctrl+C** or the **Stop** button) before starting another, then refresh the browser tab.
  
